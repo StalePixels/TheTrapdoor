@@ -4,9 +4,19 @@ A mod for the ZX Spectrum Next of the Spectrum game The Trapdoor, by Don Priestl
 
 <img src="docs/screenshots/berk.png" width="256" height="192" alt="Berk by the trap door"> <img src="docs/screenshots/kitchen.png" width="256" height="192" alt="The kitchen with the shelves"> <img src="docs/screenshots/creature.png" width="256" height="192" alt="The fire creature at the open trap door">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [The Trapdoor Enhancer](https://spun.nextbestnetwork.com/catalogue/l79btz). On a Next with SPUN:
+
+```
+.spun get l79btz
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/l79btz/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_trapdoor](https://www.stalepixels.com/dev/spooge/the_trapdoor/).
+
 ## Start it
 
-Copy `TheTrapdoor.nex` to a folder on the SD card, and open it in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `The Trapdoor.tap`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
+Open `TheTrapdoor.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `The Trapdoor.tap`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 The loading screen stays, with the tune, until you press a key. The menu reads the keys between two notes, so hold a key for a moment.
 
